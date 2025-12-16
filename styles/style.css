@@ -1,0 +1,172 @@
+@import url('https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Momo+Trust+Display&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Kanit;
+}
+
+.background-gen{
+    background-image: url(../assests/img/backgrpund.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.encabezado{
+    background-color: rgba(0, 0, 0, 1);
+    position: sticky;
+    top: 0;
+    height: 10vh;
+    display: flex;
+    flex-flow: row wrap;
+    align-items: center;
+}
+
+.encabezado-inicio{
+    background-color: rgba(0, 0, 0, 0.95);
+    position: sticky;
+    top: 0;
+    height: 10vh;
+    display: flex;
+    flex-flow: row wrap;
+    align-items: center;
+}
+
+.logo{
+    height: 10vh;
+    width: auto;
+}
+
+.color-nav{
+    color: #d05224;
+}
+
+.main-inicio{
+    background-color: rgba(0, 0, 0, 0.8);
+}
+
+.main-global{
+    background-color: rgba(0, 0, 0, 0.98);
+}
+
+.img-inicio{
+    height: 70vh;
+    width: auto;
+    }
+
+.h2-inicio{
+    font-weight: 400;
+    color: white;
+    font-size: 30px;
+    font-weight: 400;
+    color: white;
+    height: 40vh;
+    width: 100vw;
+    padding: 200px 100px 40px 100px;
+    display: flex;
+    align-items: center;
+}
+
+.caratulas-anime{
+    height: 20vh;
+    width: auto;
+    border-radius: 10px;
+    }
+
+a{
+    text-decoration: none;
+    color: beige;
+}
+
+.lista-encabezado{
+    font-size: 17px;
+    text-transform: uppercase;
+    list-style: none;
+    font-weight: 400;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-between;
+    
+}
+
+.redes{
+    height: 6vh;
+    width: auto;
+    }
+
+.h1-inicio{
+    /*background-color: #d05224;*/
+    font-size: 40px;
+    font-weight: 700;
+    color: white;
+    height: 40vh;
+    width: 90vw;
+    padding: 200px 150px 50px 100px;
+    display: flex;
+    align-items: center;
+}
+ 
+.boton-inicio{
+    margin: 50px;
+}
+
+.h1-gen{
+    font-size: 28px;
+    font-weight: 400;
+    color: white
+}
+
+h2{
+    font-weight: 500;
+    color: white;
+}
+
+.h3-footer{
+    color: white;
+    font-weight: 200;
+}
+
+.h3-directorio{
+    font-weight: 300;
+}
+
+.div-comentario{
+    border-left: solid darkgrey;
+    border-radius: 10px;
+}
+
+.a-comunidad{
+    font-weight: 500;
+}
+
+.h4-comentario{
+    font-weight: 400;
+    color: gray;
+}
+
+.h4-comentario1{
+    font-weight: 400;
+    color: white;
+}
+
+.p-sobren{
+    color: white;
+}
+
+.footer-inicio{
+    font-size: 15px;
+    font-weight: 100;
+    background-color: rgba(0, 0, 0, 0.95);
+    
+}
+
+.footer-gen{
+    font-size: 15px;
+    font-weight: 100;
+    background-color: rgba(0, 0, 0, 1);
+}
+
+.label-com{
+    color: white;
+}
+
